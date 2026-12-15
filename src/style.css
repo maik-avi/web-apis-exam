@@ -82,3 +82,22 @@ p {
   flex-direction: column;
   box-sizing: border-box;
 }
+
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2rem;
+}
+
+.galeria img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+.tarjeta.raza {
+  padding: 0;
+  overflow: hidden;
+  cursor: pointer;
+}

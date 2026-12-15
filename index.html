@@ -1,13 +1,40 @@
 <!doctype html>
-<html lang="en">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>the-pet-api</title>
+    <title>Dog Breed</title>
   </head>
   <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.ts"></script>
+    <main id="app">
+      <h1 id="titulo">Dog Breed</h1>
+
+      <div class="controles">
+        <div>
+          <label for="buscador">Buscar raza</label>
+          <input type="search" id="buscador" />
+        </div>
+
+        <div>
+          <label for="orden">Ordenar por nombre</label>
+          <select id="orden">
+            <option value="az">A–Z</option>
+            <option value="za">Z–A</option>
+          </select>
+        </div>
+      </div>
+
+      <button type="button" id="volver-catalogo" hidden>Previous</button>
+
+      <div id="galeria" class="galeria"></div>
+
+      <nav id="paginacion" aria-label="Paginación del catálogo">
+        <button type="button" id="anterior" disabled>Anterior</button>
+        <span id="pagina-actual"></span>
+        <button type="button" id="siguiente" disabled>Siguiente</button>
+      </nav>
+    </main>
+    <script type="module" src="/src/main.js"></script>
   </body>
 </html>
